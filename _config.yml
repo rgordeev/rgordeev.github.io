@@ -1,5 +1,5 @@
 title: Роман Гордеев
-description: Личный сайт. Заметки, планы и подробные разборы.
+description: Личный журнал Романа Гордеева. Лекция по компьютерному зрению и программа жима лёжа на 12 недель.
 url: https://rgordeev.github.io
 lang: ru
 timezone: Europe/Moscow
@@ -10,3 +10,6 @@ exclude:
   - scripts/
   - publish/raw/
   - publish/work/
+  - publish/lection07/tools/
+  - publish/lection07/visual-catalog.md
+  - publish/lection07/assets/manifest.json

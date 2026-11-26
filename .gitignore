@@ -1,6 +1,26 @@
-# Publish the finished article; keep sources and previews local.
+# Publish finished articles and the lecture's runtime assets.
 /publish/*
 !/publish/bench-press-90-to-100.html
+!/publish/lection07/
+/publish/lection07/*
+!/publish/lection07/index.html
+!/publish/lection07/atlas.css
+!/publish/lection07/show.js
+!/publish/lection07/show-data.js
+!/publish/lection07/assets/
+/publish/lection07/assets/*
+!/publish/lection07/assets/*.png
+!/publish/lection07/assets/three-dogs.jpg
+!/publish/lection07/assets/fonts/
+/publish/lection07/assets/fonts/*
+!/publish/lection07/assets/fonts/fonts.css
+!/publish/lection07/assets/fonts/*.woff2
+!/publish/lection07/assets/fonts/*.otf
+!/publish/lection07/assets/fonts/*-LICENSE.txt
+!/publish/lection07/assets/source/
+/publish/lection07/assets/source/*
+!/publish/lection07/assets/source/page-*.png
+!/publish/lection07/assets/source/LICENSE.txt
 
 # Jekyll output and caches.
 /_site/

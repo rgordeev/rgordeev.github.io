@@ -48,6 +48,7 @@ main:focus { outline: none; }
 .mobile-quick-link { display: none; }
 
 .journal-main, .entry, .entry-feature, .program-access { min-width: 0; }
+.entry + .entry { margin-top: 32px; }
 .journal-topline { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 23px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
 .journal-topline h1 { font-size: 18px; font-weight: 600; letter-spacing: -.02em; line-height: 1.4; }
 .publication-count { color: var(--muted); font: 12px/1.5 var(--mono); }
@@ -174,6 +175,7 @@ main:focus { outline: none; }
   .journal-topline h1 { font-size: 17px; }
   .publication-count { font-size: 12px; }
   .entry-feature { padding: 0; border: 0; border-radius: 0; background: transparent; }
+  .entry + .entry { padding-top: 28px; border-top: 1px solid var(--line); }
   .entry-meta { gap: 8px 12px; font-size: 12px; }
   .entry-kind::before { margin-right: 12px; }
   .entry-feature h2 { max-width: 19ch; margin-top: 15px; font-size: clamp(32px, 6.6vw, 43px); line-height: 1.1; letter-spacing: -.04em; }
